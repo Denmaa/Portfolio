@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio BTS SIO — Timothé DENIS--MATHIEU</title>
+<meta name="description" content="Portfolio d'un étudiant en BTS SIO : réalisations, compétences, veille technologique et preuves (épreuve E5).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--encre:#252321;--terra:#A9563F;--terra-clair:#D18C70;--beige:#E9DFD1;--ivoire:#F7F4EF;--gris:#77716B;
+--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--r:6px;--s:clamp(3.5rem,8vw,7rem)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--ivoire);color:var(--encre);font:400 1.0625rem/1.65 var(--sans);overflow-x:hidden}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--encre);color:#fff;padding:.5rem 1rem;z-index:99}
+a{color:var(--terra)}a:hover{color:var(--encre)}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem clamp(1rem,4vw,3rem);background:var(--encre);color:var(--ivoire)}
+.nav a{color:var(--ivoire);text-decoration:none}.brand{font:600 1.15rem var(--serif)}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;overflow-x:auto}
+.nav li a{display:block;padding:.65rem .8rem;font-size:.95rem;border-bottom:2px solid transparent;white-space:nowrap}
+.nav li a:hover,.nav li a.on{border-color:var(--terra-clair);color:var(--terra-clair)}
+@media(max-width:700px){.nav{flex-direction:column;align-items:stretch;gap:0}.brand{display:none}}
+.wrap{max-width:1100px;margin:auto;padding:0 clamp(1rem,4vw,2rem)}
+section{padding:var(--s) 0}.alt{background:var(--beige)}.dark{background:var(--encre);color:var(--ivoire)}
+.eyebrow{font:500 .8rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin:0 0 .8rem}
+.dark .eyebrow{color:var(--terra-clair)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0 0 1rem}
+h1{font-size:clamp(2.8rem,9vw,6.5rem);letter-spacing:-.02em}h1 em{color:var(--terra)}
+h2{font-size:clamp(2rem,5vw,3.2rem);max-width:20ch}h3{font-size:1.6rem;margin-top:3rem}h4{font-size:1.2rem;margin:1.6rem 0 .4rem;color:var(--terra)}
+.hero{padding:clamp(4rem,12vw,9rem) clamp(1rem,4vw,3rem) var(--s);max-width:1100px;margin:auto}
+.lead{max-width:60ch;font-size:1.2rem}.note{color:var(--gris);max-width:70ch}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;min-height:44px;padding:.7rem 1.4rem;background:var(--terra);color:#fff;border:2px solid var(--terra);border-radius:var(--r);text-decoration:none;font-weight:600;cursor:pointer;font-family:inherit;font-size:1rem;transition:background .2s}
+.btn:hover{background:var(--encre);border-color:var(--encre);color:#fff}
+.btn.ghost{background:transparent;color:var(--encre);border-color:var(--encre)}.btn.ghost:hover{background:var(--encre);color:var(--ivoire)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1.2rem;margin-top:2rem}
+.card{background:var(--ivoire);border:1px solid var(--beige);border-radius:var(--r);padding:1.4rem;display:flex;flex-direction:column;gap:.7rem}
+.alt .card{border-color:#d6c9b6}.card h3,.card h4{margin:0;font-size:1.35rem;color:var(--encre)}
+.card p{margin:0}.meta{color:var(--gris);font-size:.88rem}
+.badges{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.badge{background:var(--beige);color:var(--encre);padding:.15rem .6rem;border-radius:99px;font-size:.82rem}
+.badge.tbc{background:transparent;border:1px dashed var(--terra);color:var(--terra)}
+.tbc-text{color:var(--terra);font-weight:500}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.filters button{min-height:44px;padding:.4rem 1rem;border:1.5px solid var(--encre);background:transparent;border-radius:99px;cursor:pointer;font:inherit;font-size:.92rem}
+.filters button[aria-pressed=true]{background:var(--encre);color:var(--ivoire)}
+.matrix-wrap{overflow-x:auto;border:1px solid var(--beige);border-radius:var(--r);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{padding:.7rem .8rem;border-bottom:1px solid var(--beige);text-align:center;vertical-align:middle}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--ivoire);min-width:230px;max-width:280px;z-index:1}
+thead th{background:var(--beige);font-weight:600;vertical-align:bottom}
+tr.bloc th{background:var(--encre);color:var(--ivoire);text-align:left}
+.dot{color:var(--terra);font-size:1.3rem}.matrix-wrap button{background:none;border:0;color:var(--terra);text-decoration:underline;cursor:pointer;font:inherit;padding:.4rem}
+dialog{border:0;border-radius:var(--r);background:var(--ivoire);color:var(--encre);padding:0;width:min(860px,96vw);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(37,35,33,.7)}
+#fiche-body,#lb-body{padding:clamp(1.2rem,4vw,2.5rem)}
+.close{position:sticky;top:.5rem;float:right;margin:.5rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--encre);color:var(--ivoire);cursor:pointer;font-size:1.1rem;z-index:2}
+.rub{border-left:3px solid var(--terra-clair);padding-left:1rem;margin-bottom:1rem}
+.rub ul{margin:.3rem 0;padding-left:1.1rem}
+.proofs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.proof{border:1px solid var(--beige);border-radius:var(--r);padding:1rem;background:#fff;text-align:left;font:inherit;color:inherit}
+.proof.todo{border:2px dashed var(--terra-clair)}button.proof{cursor:pointer}button.proof:hover{border-color:var(--terra)}
+.proof img{width:100%;height:140px;object-fit:cover;border-radius:4px}
+.contact{list-style:none;padding:0;display:grid;gap:1rem;font-size:1.2rem}.dark a{color:var(--terra-clair)}.dark a:hover{color:#fff}
+.foot{background:var(--encre);color:var(--ivoire);border-top:1px solid #4a4642;padding:2rem 0;font-size:.92rem}
+.foot a{color:var(--ivoire);margin-right:1rem}.foot p{color:#c9c2b8}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="nav">
+  <a class="brand" href="#accueil" id="brand">Portfolio</a>
+  <nav aria-label="Navigation principale"><ul>
+    <li><a href="#accueil">Accueil</a></li><li><a href="#competences">Compétences</a></li>
+    <li><a href="#realisations">Réalisations</a></li><li><a href="#veille">Veille</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</header>
+<main id="main">
+  <section id="accueil" class="hero" aria-labelledby="h-accueil">
+    <p class="eyebrow" id="hero-eyebrow"></p>
+    <h1 id="h-accueil"></h1>
+    <p class="lead" id="hero-intro"></p>
+    <div class="cta"><a class="btn" href="#realisations">Voir mes réalisations</a><a class="btn ghost" href="#competences">Mes compétences</a><a class="btn ghost" href="#contact">Me contacter</a></div>
+  </section>
+
+  <section id="competences" aria-labelledby="h-comp"><div class="wrap">
+    <p class="eyebrow">02 — Compétences</p><h2 id="h-comp">Ce que je sais faire, preuves à l'appui</h2>
+    <div id="skills" class="cards"></div>
+    <h3>Matrice de compétences</h3>
+    <p class="note">Lignes : compétences du référentiel · Colonnes : réalisations · ● = compétence mobilisée. Cliquez sur une réalisation pour ouvrir sa fiche.</p>
+    <div class="matrix-wrap" tabindex="0" role="region" aria-label="Matrice de compétences, défilement horizontal possible"><table id="matrix"></table></div>
+  </div></section>
+
+  <section id="realisations" class="alt" aria-labelledby="h-real"><div class="wrap">
+    <p class="eyebrow">03 — Réalisations</p><h2 id="h-real">Études de cas</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par catégorie"></div>
+    <div id="projects" class="cards"></div>
+  </div></section>
+
+  <section id="veille" aria-labelledby="h-veille"><div class="wrap">
+    <p class="eyebrow">04 — Veille technologique</p><h2 id="h-veille">Sujets suivis</h2>
+    <div id="veille-list" class="cards"></div>
+  </div></section>
+
+  <section id="contact" class="dark" aria-labelledby="h-contact"><div class="wrap">
+    <p class="eyebrow">05 — Contact</p><h2 id="h-contact">Échangeons</h2>
+    <ul id="contact-list" class="contact"></ul>
+  </div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p id="foot-id"></p>
+  <nav aria-label="Pied de page"><a href="#accueil">Accueil</a> <a href="#competences">Compétences</a> <a href="#realisations">Réalisations</a> <a href="#veille">Veille</a> <a href="#contact">Contact</a></nav>
+  <p id="foot-copy"></p>
+</div></footer>
+
+<dialog id="fiche" aria-labelledby="fiche-title"><button class="close" id="fiche-close" aria-label="Fermer la fiche">✕</button><div id="fiche-body"></div></dialog>
+<dialog id="lightbox" aria-label="Aperçu de la preuve"><button class="close" id="lb-close" aria-label="Fermer l'aperçu">✕</button><div id="lb-body"></div></dialog>
+<script>
+/* ============ TOUT LE CONTENU EST ICI — modifiez uniquement ce fichier ============
+   Les mentions [À COMPLÉTER], [PREUVE À AJOUTER], [COMPÉTENCE À VALIDER] s'affichent
+   en terracotta : remplacez-les par vos vraies informations. */
+const PROFIL = {
+  prenomNom: "Timothé DENIS--MATHIEU",
+  specialite: "SLAM",
+  etablissement: "Nexa Digital School",
+  projetPro: "Après mon BTS, je souhaite intégrer une entreprise, gagner en autonomie financière et progresser dans le métier de développeur, tout en continuant à développer mes projets personnels.",
+  annee: "2026",
+  session: "2028",
+  intro: "Bonjour, je suis Timothé DENIS--MATHIEU, étudiant en première année de BTS SIO option SLAM (Solutions logicielles et applications métiers) à Nexa Digital School. J'apprends le développement à travers des projets concrets, dont ce portfolio et Mymora, une application web de journal de bord que j'ai mise en ligne avec son propre nom de domaine. Je m'appuie sur des outils d'IA et je m'efforce de comprendre chaque choix technique pour pouvoir l'expliquer. Mon objectif : intégrer une entreprise après mes études, tout en continuant mes projets personnels."
+};
+const CONTACT = [
+  {label:"E-mail", valeur:"timdenismathieu@gmail.com", url:"mailto:timdenismathieu@gmail.com"},
+  {label:"GitHub", valeur:"github.com/Denmaa", url:"https://github.com/Denmaa"},
+  {label:"LinkedIn", valeur:"Timothé Denis-Mathieu", url:"https://www.linkedin.com/in/timoth%C3%A9-denis%E2%80%94mathieu-40851740a/"}
+];
+
+/* Compétences : niveau = ce que VOUS avez réellement démontré. "statut" : "valide" ou "a-valider"
+   Tout est « à valider » tant qu'un enseignant ne l'a pas confirmé. */
+const COMPETENCES = [
+  {domaine:"Développement d'applications web", items:[
+    {nom:"Concevoir et développer une solution applicative", statut:"a-valider", realisation:"mymora"},
+    {nom:"Gérer les données", statut:"a-valider", realisation:"mymora"}
+  ]},
+  {domaine:"Cybersécurité", items:[
+    {nom:"Assurer la cybersécurité d'une solution applicative et de son développement", statut:"a-valider", realisation:"[À COMPLÉTER : ce que tu as réellement mis en place]"}
+  ]}
+];
+
+/* Référentiel : intitulés au niveau des activités du BTS SIO option SLAM.
+   À vérifier avec ton enseignant : les compétences détaillées (2.1.1, 2.1.2…) sont dans l'annexe I b
+   du référentiel officiel, à recopier si ton jury les demande. */
+const REFERENTIEL = [
+  {id:"B2-1", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Concevoir et développer une solution applicative"},
+  {id:"B2-2", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Assurer la maintenance corrective ou évolutive d'une solution applicative"},
+  {id:"B2-3", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Gérer les données"},
+  {id:"B3-1", bloc:"Bloc 3 — Cybersécurité des services informatiques", intitule:"Assurer la cybersécurité d'une solution applicative et de son développement"},
+  {id:"B3-2", bloc:"Bloc 3 — Cybersécurité des services informatiques", intitule:"Protéger les données à caractère personnel"}
+];
+
+/* Réalisations : une fiche = un objet. Dupliquez le premier pour en ajouter. */
+const REALISATIONS = [
+{
+  id:"portfolio", titre:"Création de mon portfolio BTS SIO", categorie:"Développement web",
+  resume:"Conception d'un portfolio statique (HTML, CSS, JavaScript) avec l'assistance de Claude, puis relu, testé et adapté, et publié sur GitHub Pages.",
+  technos:["HTML","CSS","JavaScript","Git","GitHub Pages","Visual Studio Code"],
+  competences:["B2-1"], competencesAValider:true,
+  contexte:["Besoin : disposer d'un portfolio présentable au jury de l'épreuve E5 (session 2028).","Réalisé pour moi-même, en première année de BTS SIO.","Début du travail : 11 septembre 2026. [À COMPLÉTER : durée totale]"],
+  objectif:["Un site présentant mes 5 sections obligatoires, facile à enrichir sans le reconstruire.","Contraintes : authenticité totale, accessible, lisible sur mobile.","Critères de réussite : le jury trouve chaque section en moins de 10 secondes."],
+  demarche:["J'ai rédigé un cahier des charges détaillé, puis utilisé Claude (IA) comme outil d'assistance pour générer le code initial.","Étapes : génération, relecture du code, tests dans le navigateur, adaptation. J'ai moi-même renseigné mes informations personnelles et ajusté le style du texte. [À COMPLÉTER : précise exactement quel style de texte tu as changé]","Outils : Visual Studio Code, navigateur, Git et GitHub, GitHub Pages pour l'hébergement.","Le site est écrit en HTML, CSS et JavaScript simples, sans framework (un framework est un ensemble d'outils prêts à l'emploi, comme React). Ce choix m'a été proposé par l'assistant IA : l'hébergement est gratuit, il n'y a pas de serveur à maintenir et le code reste assez court pour être compris en entier. [À VÉRIFIER : garde cette phrase seulement quand tu peux l'expliquer à l'oral]"],
+  resultat:["Un site à 5 sections dont le contenu est séparé du code (js/data.js).","Vérification : [À COMPLÉTER APRÈS TES TESTS : navigateurs, mobile, clavier, validateur HTML, contrastes]."],
+  bilan:["Difficultés : comprendre ce que GitHub Pages permet avec un dépôt privé sur un compte gratuit ; protéger les informations d'un site publié ; comprendre pourquoi l'icône du site n'apparaissait pas dans Google alors que la page était indexée.","Ce que j'ai appris : faire indexer un site (sitemap, Search Console), relier un nom de domaine à GitHub Pages, ajouter un lien de paiement en mode test, développer un site et une application avec l'aide d'une IA tout en posant des questions pour comprendre ses choix.","À améliorer : approfondir les compétences que j'ai commencées, en particulier le développement d'applications et la cybersécurité.","Transparence : le code a été généré avec une IA ; je ne dois présenter que ce que j'ai réellement compris et être capable de l'expliquer."],
+  preuves:[{titre:"Dépôt GitHub du portfolio",legende:"Historique des commits et fichiers du projet.",demontre:"Gestion de version et organisation du code.",img:"",lien:"[PREUVE À AJOUTER : lien du dépôt du portfolio]"}]
+},
+{
+  id:"mymora", titre:"Mymora : application web de journal de bord", categorie:"Développement web",
+  resume:"Mymora est un journal de bord : on note ce qu'on a fait, on voit sa journée heure par heure et on obtient un récap simple. La version web d'essai fonctionne dans le navigateur, sans serveur, et les données restent sur l'appareil de l'utilisateur.",
+  technos:["HTML","CSS","JavaScript","localStorage","Git","GitHub Pages","Stripe (lien de paiement en mode test)","Formspree"],
+  competences:["B2-1","B2-3","B3-1"], competencesAValider:true,
+  contexte:["Projet personnel, réalisé en première année de BTS SIO, avec l'assistance d'une IA.","Site en ligne sur mymora.xyz, hébergé sur GitHub Pages.","[À COMPLÉTER : date de début et durée]"],
+  objectif:["Permettre de saisir ce qu'on a fait (jour, heure, texte) et de voir sa journée heure par heure, avec un récap calculé sur l'appareil.","Contraintes : pas de serveur, pas de dépendance, données stockées uniquement dans le navigateur, texte en français.","Critères de réussite : « 15h courses » apparaît à 15h ; la page est lisible à 375 px sans défilement horizontal ; les entrées sont toujours là après fermeture de l'onglet ; l'export est téléchargé ; chaque bouton mène au bon endroit."],
+  demarche:["J'ai défini l'idée et le plan de la version 1 dans des fichiers texte (idee.md, plans.md) : ce qu'on construit maintenant, ce qui viendra plus tard, les étapes et un contrôle pour chacune.","J'ai utilisé une IA pour générer et faire évoluer le code, y compris une refonte graphique complète avec une charte de couleurs (cuivre et sable) et un fichier de styles commun à toutes les pages.","Mise en ligne : GitHub Pages, nom de domaine mymora.xyz, sitemap pour l'indexation, formulaire de liste d'attente (Formspree) et lien de paiement Stripe en mode test.","Choix technique : les données sont enregistrées dans le navigateur (localStorage) plutôt que sur un serveur, pour ne rien collecter sur les utilisateurs. [À VÉRIFIER : confirme que tu peux expliquer ce choix à l'oral]"],
+  resultat:["Un site d'accueil, une application web d'essai (saisie, journée heure par heure, récap, suppression avec annulation, export JSON) et une page de remerciement après paiement.","Point délicat traité : le stockage du navigateur peut être bloqué (navigation privée) ; l'application affiche alors un message d'avertissement.","Vérification : [À COMPLÉTER APRÈS TES TESTS : ceux que tu as faits toi-même, avec la date]."],
+  bilan:["Difficultés : [À COMPLÉTER avec tes mots : par exemple l'indexation, le nom de domaine, le paiement].","Ce que j'ai appris : mettre en ligne un produit complet (site, application, domaine, indexation, paiement en test) et décrire un besoin assez précisément pour qu'une IA produise un résultat utilisable.","À améliorer : le mode vocal, le récap généré par IA et l'application mobile restent à faire ; il faudra aussi vérifier chaque point de sécurité et de protection des données.","Transparence : le code a été généré avec une IA ; je ne dois présenter que ce que j'ai réellement compris et être capable de l'expliquer."],
+  preuves:[
+    {titre:"Dépôt GitHub de Mymora",legende:"Code source, historique des commits, README.",demontre:"Gestion de version et organisation d'un projet.",img:"",lien:"https://github.com/Denmaa/Mymora"},
+    {titre:"Site en ligne",legende:"Page d'accueil et version web d'essai.",demontre:"Mise en ligne, nom de domaine et indexation.",img:"",lien:"https://mymora.xyz"}
+  ]
+}
+];
+
+/* Veille : ajoutez un objet par sujet. Ne mettez que de vraies sources consultées. */
+const VEILLE = [
+  {sujet:"[SUJET 1 À COMPLÉTER]", retient:"[CE QUE J'EN RETIENS — À COMPLÉTER]", source:"[NOM DE LA SOURCE]", date:"[DATE DE CONSULTATION]", url:""},
+  {sujet:"[SUJET 2 À COMPLÉTER]", retient:"[CE QUE J'EN RETIENS — À COMPLÉTER]", source:"[NOM DE LA SOURCE]", date:"[DATE DE CONSULTATION]", url:""}
+];
+
+</script>
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* Les mentions entre crochets ressortent en terracotta pour ne pas être oubliées */
+const fx=t=>esc(t).replace(/\[[^\]]+\]/g,m=>`<span class="tbc-text">${m}</span>`);
+const link=(url,txt,cls="")=>url?`<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${fx(txt)}</a>`:fx(txt);
+
+/* Accueil + pied de page */
+document.title=`Portfolio BTS SIO — ${PROFIL.prenomNom}`;
+$("#brand").textContent=PROFIL.prenomNom.startsWith("[")?"Portfolio BTS SIO":PROFIL.prenomNom;
+$("#hero-eyebrow").innerHTML=`01 — Étudiant en BTS SIO · ${fx(PROFIL.specialite)} · ${fx(PROFIL.etablissement)}`;
+$("#h-accueil").innerHTML=`<em>${fx(PROFIL.prenomNom)}</em>`;
+$("#hero-intro").innerHTML=fx(PROFIL.intro);
+$("#foot-id").innerHTML=`<strong>${fx(PROFIL.prenomNom)}</strong> — BTS SIO ${fx(PROFIL.specialite)}`;
+$("#foot-copy").innerHTML=`© ${PROFIL.annee} ${fx(PROFIL.prenomNom)}. Tous droits réservés.`;
+
+/* Compétences */
+$("#skills").innerHTML=COMPETENCES.map(d=>`<article class="card"><h4>${fx(d.domaine)}</h4><ul class="badges">${d.items.map(i=>`<li class="badge ${i.statut==="valide"?"":"tbc"}">${fx(i.nom)}</li>`).join("")}</ul></article>`).join("");
+
+/* Matrice */
+function renderMatrix(){
+  let h=`<thead><tr><th scope="col">Compétence du référentiel</th>${REALISATIONS.map(r=>`<th scope="col"><button data-open="${r.id}">${esc(r.titre)}</button></th>`).join("")}</tr></thead><tbody>`;
+  let last="";
+  REFERENTIEL.forEach(c=>{
+    if(c.bloc!==last){h+=`<tr class="bloc"><th colspan="${REALISATIONS.length+1}" scope="colgroup">${esc(c.bloc)}</th></tr>`;last=c.bloc}
+    h+=`<tr><th scope="row">${fx(c.intitule)}</th>${REALISATIONS.map(r=>`<td>${r.competences.includes(c.id)?`<span class="dot" aria-label="Mobilisée${r.competencesAValider?" (à valider)":""}">●</span>`:`<span aria-label="Non mobilisée">–</span>`}</td>`).join("")}</tr>`;
+  });
+  $("#matrix").innerHTML=h+"</tbody>";
+}
+renderMatrix();
+
+/* Réalisations + filtres */
+const cats=["Tous",...new Set(REALISATIONS.map(r=>r.categorie))];
+let cat="Tous";
+function renderProjects(){
+  $("#filters").innerHTML=cats.map(c=>`<button aria-pressed="${c===cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+  $("#projects").innerHTML=REALISATIONS.filter(r=>cat==="Tous"||r.categorie===cat).map(r=>`
+  <article class="card"><p class="meta">${esc(r.categorie)}</p><h3>${esc(r.titre)}</h3><p>${fx(r.resume)}</p>
+  <ul class="badges">${r.technos.map(t=>`<li class="badge ${t.includes("[")?"tbc":""}">${fx(t)}</li>`).join("")}</ul>
+  <p class="meta">Compétences : ${r.competences.map(id=>esc(id)).join(", ")}${r.competencesAValider?" <span class='tbc-text'>[À VALIDER]</span>":""}</p>
+  <p class="meta">Preuves : ${r.preuves.length}</p>
+  <button class="btn" data-open="${r.id}">Ouvrir la fiche complète</button></article>`).join("");
+}
+renderProjects();
+$("#filters").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){cat=b.dataset.cat;renderProjects();$(`[data-cat="${cat}"]`).focus()}});
+
+/* Fiche détaillée : 6 rubriques dans l'ordre imposé */
+const ul=a=>`<ul>${a.map(x=>`<li>${fx(x)}</li>`).join("")}</ul>`;
+function openFiche(id){
+  const r=REALISATIONS.find(x=>x.id===id);if(!r)return;
+  const comp=r.competences.map(cid=>{const c=REFERENTIEL.find(x=>x.id===cid);return `${esc(cid)} — ${fx(c?c.intitule:"[COMPÉTENCE INCONNUE]")}`});
+  $("#fiche-body").innerHTML=`<p class="eyebrow">${esc(r.categorie)}</p><h3 id="fiche-title" style="margin-top:0">${esc(r.titre)}</h3>
+  <ul class="badges">${r.technos.map(t=>`<li class="badge">${fx(t)}</li>`).join("")}</ul>
+  <h4>1. Contexte</h4><div class="rub">${ul(r.contexte)}</div>
+  <h4>2. Objectif</h4><div class="rub">${ul(r.objectif)}</div>
+  <h4>3. Démarche</h4><div class="rub">${ul(r.demarche)}</div>
+  <h4>4. Résultat</h4><div class="rub">${ul(r.resultat)}
+  <div class="proofs">${r.preuves.length?r.preuves.map((p,i)=>proof(p,i)).join(""):""}</div></div>
+  <h4>5. Compétences${r.competencesAValider?' <span class="tbc-text">[À VALIDER]</span>':""}</h4><div class="rub">${ul(comp)}</div>
+  <h4>6. Bilan</h4><div class="rub">${ul(r.bilan)}</div>`;
+  $("#fiche").dataset.id=id;$("#fiche").showModal();
+}
+function proof(p,i){
+  const body=`<strong>${fx(p.titre)}</strong><br><span class="meta">${fx(p.legende)}</span><br><span class="meta"><em>Démontre :</em> ${fx(p.demontre)}</span>`;
+  if(p.img)return `<button class="proof" data-proof="${i}"><img src="${esc(p.img)}" alt="${esc(p.titre)} — ${esc(p.legende)}" loading="lazy">${body}<br><span class="meta">Cliquer pour agrandir</span></button>`;
+  return `<div class="proof todo">${body}<br>${p.lien?link(p.lien,"Consulter"):'<span class="tbc-text">[PREUVE À AJOUTER]</span>'}</div>`;
+}
+document.addEventListener("click",e=>{
+  const o=e.target.closest("[data-open]");if(o)openFiche(o.dataset.open);
+  const p=e.target.closest("[data-proof]");
+  if(p){const r=REALISATIONS.find(x=>x.id===$("#fiche").dataset.id),pr=r.preuves[p.dataset.proof];
+    $("#lb-body").innerHTML=`<img src="${esc(pr.img)}" alt="${esc(pr.titre)}" style="max-width:100%"><p><strong>${esc(pr.titre)}</strong> — ${esc(pr.legende)}</p>`;$("#lightbox").showModal()}
+});
+$("#fiche-close").onclick=()=>$("#fiche").close();$("#lb-close").onclick=()=>$("#lightbox").close();
+["fiche","lightbox"].forEach(i=>$("#"+i).addEventListener("click",e=>{if(e.target.id===i)e.target.close()}));
+
+/* Veille */
+$("#veille-list").innerHTML=VEILLE.map(v=>`<article class="card"><p class="meta">Sujet</p><h3>${fx(v.sujet)}</h3>
+<h4>Ce que j'en retiens</h4><p>${fx(v.retient)}</p><h4>Source</h4><p>${link(v.url,v.source)} <span class="meta">· consultée le ${fx(v.date)}</span></p>${v.url?"":'<p class="meta">Lien externe à renseigner.</p>'}</article>`).join("");
+
+/* Contact */
+$("#contact-list").innerHTML=CONTACT.map(c=>`<li><span class="meta" style="color:#c9c2b8">${esc(c.label)}</span><br>${link(c.url,c.valeur)}</li>`).join("");
+
+/* Lien actif dans la navigation */
+const links=[...document.querySelectorAll(".nav li a")];
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"})
+ .observe&&document.querySelectorAll("main section").forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+s.id))}),{rootMargin:"-40% 0px -55% 0px"}).observe(s));
+
+</script>
+</body></html>
