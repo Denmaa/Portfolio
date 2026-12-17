@@ -247,7 +247,10 @@ const REALISATIONS = [
   demarche:["J'ai rédigé un cahier des charges détaillé, puis utilisé Claude (IA) comme outil d'assistance pour générer le code initial.","Étapes : génération, relecture du code, tests dans le navigateur, adaptation. J'ai moi-même renseigné mes informations personnelles et ajusté le style du texte. [À COMPLÉTER : précise exactement quel style de texte tu as changé]","Outils : Visual Studio Code, navigateur, Git et GitHub, GitHub Pages pour l'hébergement.","Le site est écrit en HTML, CSS et JavaScript simples, sans framework (un framework est un ensemble d'outils prêts à l'emploi, comme React). Ce choix m'a été proposé par l'assistant IA : l'hébergement est gratuit, il n'y a pas de serveur à maintenir et le code reste assez court pour être compris en entier. [À VÉRIFIER : garde cette phrase seulement quand tu peux l'expliquer à l'oral]"],
   resultat:["Un site à 5 sections dont le contenu est séparé du code (js/data.js).","Vérification : [À COMPLÉTER APRÈS TES TESTS : navigateurs, mobile, clavier, validateur HTML, contrastes]."],
   bilan:["Difficultés : comprendre ce que GitHub Pages permet avec un dépôt privé sur un compte gratuit ; protéger les informations d'un site publié ; comprendre pourquoi l'icône du site n'apparaissait pas dans Google alors que la page était indexée.","Ce que j'ai appris : faire indexer un site (sitemap, Search Console), relier un nom de domaine à GitHub Pages, ajouter un lien de paiement en mode test, développer un site et une application avec l'aide d'une IA tout en posant des questions pour comprendre ses choix.","À améliorer : approfondir les compétences que j'ai commencées, en particulier le développement d'applications et la cybersécurité.","Transparence : le code a été généré avec une IA ; je ne dois présenter que ce que j'ai réellement compris et être capable de l'expliquer."],
-  preuves:[{titre:"Dépôt GitHub du portfolio",legende:"Historique des commits et fichiers du projet.",demontre:"Gestion de version et organisation du code.",img:"",lien:""}]
+  preuves:[
+    {titre:"Dépôt GitHub du portfolio",legende:"Historique des commits et fichiers du projet.",demontre:"Gestion de version et organisation du code.",img:"",lien:""},
+    {titre:"Édition du code dans Visual Studio Code",legende:"Fichier index.html du portfolio ouvert dans l'éditeur, avec la structure des données (réalisations, preuves, veille) et un terminal PowerShell.",demontre:"Relecture et modification du code généré, utilisation de Visual Studio Code et d'un terminal.",img:"img/vscode-divers-capture.png",lien:""}
+  ]
 },
 {
   id:"mymora", titre:"Mymora : application web de journal de bord", categorie:"Développement web",
@@ -266,7 +269,10 @@ const REALISATIONS = [
   bilan:["Difficultés : faire indexer le site (sitemap, Search Console) et comprendre pourquoi l'icône n'apparaissait pas dans Google alors que la page était indexée ; relier le nom de domaine mymora.xyz à GitHub Pages ; utiliser le lien de paiement Stripe en mode test (aucun prélèvement réel).","Ce que j'ai appris : mettre en ligne un produit complet (site, application, domaine, indexation, paiement en test) et décrire un besoin assez précisément pour qu'une IA produise un résultat utilisable.","À améliorer : le mode vocal, le récap généré par IA et l'application mobile restent à faire ; il faudra aussi vérifier chaque point de sécurité et de protection des données.","Transparence : le code a été généré avec une IA"],
   preuves:[
     {titre:"Dépôt GitHub de Mymora",legende:"Code source, historique des commits, README.",demontre:"Gestion de version et organisation d'un projet.",img:"",lien:"https://github.com/Denmaa/Mymora"},
-    {titre:"Site en ligne",legende:"Page d'accueil et version web d'essai.",demontre:"Mise en ligne, nom de domaine et indexation.",img:"",lien:"https://mymora.xyz"}
+    {titre:"Site en ligne",legende:"Page d'accueil et version web d'essai.",demontre:"Mise en ligne, nom de domaine et indexation.",img:"",lien:"https://mymora.xyz"},
+    {titre:"Test du build de développement Expo",legende:"QR code à scanner pour ouvrir le projet dans Expo Go, pendant un essai de version mobile.",demontre:"Test et développement d'une version mobile de l'application.",img:"img/mymora-qrcode.webp",lien:""},
+    {titre:"Environnement de développement",legende:"PC portable avec le terminal (commandes Expo) et, sur le second écran, le code du projet et la conversation avec l'assistant IA.",demontre:"Organisation du poste de travail et suivi du développement avec une IA.",img:"img/mymora-pc-ecran.webp",lien:""},
+    {titre:"Page d'accueil de Mymora",legende:"Capture de mymora.xyz : présentation du principe (noter ce qu'on a fait) et démonstration interactive.",demontre:"Mise en ligne et interface du site.",img:"img/mymora-site-capture.png",lien:"https://mymora.xyz"}
   ]
 }
 ,{
@@ -281,7 +287,8 @@ const REALISATIONS = [
   bilan:["Difficultés : [À COMPLÉTER avec tes mots].","Ce que ce projet m'a fait pratiquer : structurer un site de plusieurs pages autour d'une feuille de style commune et d'un menu généré par JavaScript, et écrire des outils de calcul en JavaScript.","À améliorer : [À COMPLÉTER : par exemple remplir les cours encore vides, ajouter des tests].","Transparence : [À COMPLÉTER : indique si une IA a aidé et ce que tu peux expliquer à l'oral]."],
   preuves:[
     {titre:"Dépôt GitHub du site de cours",legende:"Code source, organisation des dossiers, README.",demontre:"Organisation d'un projet web de plusieurs pages.",img:"",lien:""},
-    {titre:"Page Math : outils interactifs",legende:"Capture du convertisseur et de la calculatrice binaire.",demontre:"Développement d'outils en JavaScript.",img:"",lien:""}
+    {titre:"Page Math : outils interactifs",legende:"Capture du convertisseur et de la calculatrice binaire.",demontre:"Développement d'outils en JavaScript.",img:"",lien:""},
+    {titre:"Page d'accueil « Mes cours — BTS SIO »",legende:"Liste des matières (CEJM, Math, Informatique, Culture G, Anglais) avec une couleur par matière.",demontre:"Organisation du site en plusieurs pages et mise en page par matière.",img:"img/cours-bts-sio-capture.png",lien:""}
   ]
 }
 ];
