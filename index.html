@@ -202,6 +202,12 @@ const CONTACT = [
 /* Compétences : niveau = ce que VOUS avez réellement démontré. "statut" : "valide" ou "a-valider"
    Tout est « à valider » tant qu'un enseignant ne l'a pas confirmé. */
 const COMPETENCES = [
+  {domaine:"Support et mise à disposition de services (bloc 1)", items:[
+    {nom:"Développer la présence en ligne de l'organisation", statut:"a-valider", realisation:"mymora"},
+    {nom:"Travailler en mode projet", statut:"a-valider", realisation:"mymora"},
+    {nom:"Mettre à disposition des utilisateurs un service informatique", statut:"a-valider", realisation:"mymora"},
+    {nom:"Organiser son développement professionnel", statut:"a-valider", realisation:"portfolio"}
+  ]},
   {domaine:"Développement d'applications web", items:[
     {nom:"Concevoir et développer une solution applicative", statut:"a-valider", realisation:"mymora"},
     {nom:"Gérer les données", statut:"a-valider", realisation:"mymora"}
@@ -215,6 +221,12 @@ const COMPETENCES = [
    À vérifier avec ton enseignant : les compétences détaillées (2.1.1, 2.1.2…) sont dans l'annexe I b
    du référentiel officiel, à recopier si ton jury les demande. */
 const REFERENTIEL = [
+  {id:"B1-1", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Gérer le patrimoine informatique"},
+  {id:"B1-2", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Répondre aux incidents et aux demandes d'assistance et d'évolution"},
+  {id:"B1-3", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Développer la présence en ligne de l'organisation"},
+  {id:"B1-4", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Travailler en mode projet"},
+  {id:"B1-5", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Mettre à disposition des utilisateurs un service informatique"},
+  {id:"B1-6", bloc:"Bloc 1 — Support et mise à disposition de services informatiques (E5)", intitule:"Organiser son développement professionnel"},
   {id:"B2-1", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Concevoir et développer une solution applicative"},
   {id:"B2-2", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Assurer la maintenance corrective ou évolutive d'une solution applicative"},
   {id:"B2-3", bloc:"Bloc 2 — Conception et développement d'applications", intitule:"Gérer les données"},
@@ -228,7 +240,8 @@ const REALISATIONS = [
   id:"portfolio", titre:"Création de mon portfolio BTS SIO", categorie:"Développement web",
   resume:"Conception d'un portfolio statique (HTML, CSS, JavaScript) avec l'assistance de Claude, puis relu, testé et adapté, et publié sur GitHub Pages.",
   technos:["HTML","CSS","JavaScript","Git","GitHub Pages","Visual Studio Code"],
-  competences:["B2-1"], competencesAValider:true,
+  competences:["B2-1","B1-6"], competencesAValider:true,
+  justif:{"B1-6":"portfolio public, projet professionnel et profil LinkedIn ; la veille régulière reste à documenter par des notes datées"},
   contexte:["Besoin : disposer d'un portfolio présentable au jury de l'épreuve E5 (session 2028).","Réalisé pour moi-même, en première année de BTS SIO.","Début du travail : 11 septembre 2026. Le site continue d'évoluer au fil de la formation."],
   objectif:["Un site présentant mes 5 sections obligatoires, facile à enrichir sans le reconstruire.","Contraintes : authenticité totale, accessible, lisible sur mobile.","Critères de réussite : le jury trouve chaque section en moins de 10 secondes."],
   demarche:["J'ai rédigé un cahier des charges détaillé, puis utilisé Claude (IA) comme outil d'assistance pour générer le code initial.","Étapes : génération, relecture du code, tests dans le navigateur, adaptation. J'ai moi-même renseigné mes informations personnelles et ajusté le style du texte. [À COMPLÉTER : précise exactement quel style de texte tu as changé]","Outils : Visual Studio Code, navigateur, Git et GitHub, GitHub Pages pour l'hébergement.","Le site est écrit en HTML, CSS et JavaScript simples, sans framework (un framework est un ensemble d'outils prêts à l'emploi, comme React). Ce choix m'a été proposé par l'assistant IA : l'hébergement est gratuit, il n'y a pas de serveur à maintenir et le code reste assez court pour être compris en entier. [À VÉRIFIER : garde cette phrase seulement quand tu peux l'expliquer à l'oral]"],
@@ -240,7 +253,12 @@ const REALISATIONS = [
   id:"mymora", titre:"Mymora : application web de journal de bord", categorie:"Développement web",
   resume:"Mymora est un journal de bord : on note ce qu'on a fait, on voit sa journée heure par heure et on obtient un récap simple. La version web d'essai fonctionne dans le navigateur, sans serveur, et les données restent sur l'appareil de l'utilisateur.",
   technos:["HTML","CSS","JavaScript","localStorage","Git","GitHub Pages","Stripe (lien de paiement en mode test)","Formspree"],
-  competences:["B2-1","B2-3","B3-1"], competencesAValider:true,
+  competences:["B2-1","B2-3","B3-1","B1-3","B1-4","B1-5"], competencesAValider:true,
+  justif:{
+    "B1-3":"mise en ligne sur mymora.xyz, sitemap et indexation, image de partage ; partiel : pas de page de mentions légales complète (éditeur, hébergeur) ni de mesure de visibilité",
+    "B1-4":"idée et plan de la version 1 (maintenant / plus tard, étapes avec un contrôle chacune) ; partiel : pas de suivi du temps ni d'analyse des écarts",
+    "B1-5":"déploiement sur GitHub Pages et tests définis dans une grille de recette ; partiel : pas de rapport de test ni d'accompagnement d'utilisateurs"
+  },
   contexte:["Projet personnel, réalisé en première année de BTS SIO, avec l'assistance d'une IA.","Site en ligne sur mymora.xyz, hébergé sur GitHub Pages.","Refonte graphique « Cuivre & sable » réalisée en décembre 2026. [À COMPLÉTER : date de début du projet]"],
   objectif:["Permettre de saisir ce qu'on a fait (jour, heure, texte) et de voir sa journée heure par heure, avec un récap calculé sur l'appareil.","Contraintes : pas de serveur, pas de dépendance, données stockées uniquement dans le navigateur, texte en français.","Critères de réussite : « 15h courses » apparaît à 15h ; la page est lisible à 375 px sans défilement horizontal ; les entrées sont toujours là après fermeture de l'onglet ; l'export est téléchargé ; chaque bouton mène au bon endroit."],
   demarche:["J'ai défini l'idée et le plan de la version 1 dans des fichiers texte (idee.md, plans.md) : ce qu'on construit maintenant, ce qui viendra plus tard, les étapes et un contrôle pour chacune.","J'ai utilisé une IA pour générer et faire évoluer le code, y compris une refonte graphique complète avec une charte de couleurs (cuivre et sable) et un fichier de styles commun à toutes les pages.","Mise en ligne : GitHub Pages, nom de domaine mymora.xyz, sitemap pour l'indexation, formulaire de liste d'attente (Formspree) et lien de paiement Stripe en mode test.","Choix technique : les données sont enregistrées dans le navigateur (localStorage) plutôt que sur un serveur, pour ne rien collecter sur les utilisateurs. [À VÉRIFIER : confirme que tu peux expliquer ce choix à l'oral]"],
@@ -270,8 +288,8 @@ const REALISATIONS = [
 
 /* Veille : ajoutez un objet par sujet. Ne mettez que de vraies sources consultées. */
 const VEILLE = [
-  {sujet:"Épreuve E5 : portfolio et tableau de synthèse", retient:"Le portfolio doit rester accessible en ligne jusqu'à la fin de l'oral (pénalité de 10 points sinon) et le tableau de synthèse est obligatoire (2 points de pénalité s'il manque). Chaque compétence cochée doit pouvoir être justifiée par une preuve.", source:"Réussir mon BTS SIO (cours sur l'épreuve E5)", date:"[DATE DE CONSULTATION]", url:"https://www.reussirmonbtssio.com"},
-  {sujet:"Mentions légales d'un site Web", retient:"Un site doit indiquer son éditeur et son hébergeur, et décrire le traitement des données dès qu'il propose un formulaire de contact. Cela vaut aussi pour un portfolio.", source:"Réussir mon BTS SIO (chapitre Construire son portfolio)", date:"[DATE DE CONSULTATION]", url:"https://www.reussirmonbtssio.com"}
+  {sujet:"Hameçonnage (phishing) : reconnaître l'attaque et réagir", retient:"Une attaque par hameçonnage se fait passer pour un tiers de confiance afin d'obtenir des informations sensibles. Si on est victime : changer tout de suite les identifiants des comptes touchés, prévenir le service informatique ou cybermalveillance.gouv.fr, signaler sur PHAROS et porter plainte. Activer l'authentification à double facteur limite les dégâts.", source:"ANSSI, infographie « Hameçonnage »", date:"[DATE DE CONSULTATION]", url:"https://cyber.gouv.fr/sites/default/files/document/phishing_hameconnage_infographie_anssi.pdf"},
+  {sujet:"OWASP Top 10 : les principaux risques de sécurité des applications web", retient:"L'OWASP publie une liste de référence des dix risques les plus critiques pour les applications web, destinée aux développeurs. L'édition 2025 remplace celle de 2021 : elle commence par le contrôle d'accès défaillant, puis les erreurs de configuration de sécurité, et ajoute notamment la mauvaise gestion des conditions exceptionnelles. Je m'en sers pour relire mes projets (accès, configuration, erreurs).", source:"OWASP Foundation, OWASP Top 10:2025", date:"[DATE DE CONSULTATION]", url:"https://owasp.org/Top10/2025/0x00_2025-Introduction/"}
 ];
 
 </script>
@@ -325,7 +343,7 @@ $("#filters").addEventListener("click",e=>{const b=e.target.closest("[data-cat]"
 const ul=a=>`<ul>${a.map(x=>`<li>${fx(x)}</li>`).join("")}</ul>`;
 function openFiche(id){
   const r=REALISATIONS.find(x=>x.id===id);if(!r)return;
-  const comp=r.competences.map(cid=>{const c=REFERENTIEL.find(x=>x.id===cid);return `${esc(cid)} — ${fx(c?c.intitule:"[COMPÉTENCE INCONNUE]")}`});
+  const comp=r.competences.map(cid=>{const c=REFERENTIEL.find(x=>x.id===cid);return `${cid} — ${c?c.intitule:"[COMPÉTENCE INCONNUE]"}${r.justif&&r.justif[cid]?" : "+r.justif[cid]:""}`});
   $("#fiche-body").innerHTML=`<p class="eyebrow">${esc(r.categorie)}</p><h3 id="fiche-title" style="margin-top:0">${esc(r.titre)}</h3>
   <ul class="badges">${r.technos.map(t=>`<li class="badge">${fx(t)}</li>`).join("")}</ul>
   <h4>1. Contexte</h4><div class="rub">${ul(r.contexte)}</div>
